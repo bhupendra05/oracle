@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oracle-verify"
+version = "0.1.0"
+description = "Catch LLM hallucinations before your users do. Powered by Claude Opus 4.7's deep reasoning."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Bhupendra Gurjar", email = "bgurjar05.bg@gmail.com" }]
+keywords = ["llm", "hallucination", "verification", "claude", "opus", "anthropic", "rag", "ai-safety"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "pydantic>=2.0",
+    "anthropic>=0.40.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov"]
+
+[project.scripts]
+oracle = "oracle.cli:main"
+
+[project.urls]
+Homepage      = "https://github.com/bhupendra05/oracle"
+Repository    = "https://github.com/bhupendra05/oracle"
+Issues        = "https://github.com/bhupendra05/oracle/issues"
+
+[tool.setuptools.packages.find]
+include = ["oracle*"]
