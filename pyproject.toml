@@ -9,7 +9,7 @@ description = "Catch LLM hallucinations before your users do. Powered by Claude 
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Bhupendra Gurjar", email = "bgurjar05.bg@gmail.com" }]
+authors = [{ name = "Bhupendra Tale", email = "bgurjar05.bg@gmail.com" }]
 keywords = ["llm", "hallucination", "verification", "claude", "opus", "anthropic", "rag", "ai-safety"]
 classifiers = [
     "Development Status :: 4 - Beta",
